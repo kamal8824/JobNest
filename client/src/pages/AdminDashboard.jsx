@@ -16,8 +16,8 @@ function AdminDashboard() {
 const headers = { Authorization: `Bearer ${token}` }
       try {
         const [usersResponse, jobsResponse] = await Promise.all([
-          axios.get('http://localhost:5000/api/users', { headers }),
-          axios.get('http://localhost:5000/api/jobs'),
+          axios.get('https://jobnest-api-t8mk.onrender.com/api/users', { headers }),
+          axios.get('https://jobnest-api-t8mk.onrender.com/api/jobs'),
         ])
 
         setUsers(usersResponse.data)
@@ -37,7 +37,7 @@ const headers = { Authorization: `Bearer ${token}` }
 const token = localStorage.getItem('token')
 const headers = { Authorization: `Bearer ${token}` }
     try {
-      await axios.delete(`http://localhost:5000/api/users/${id}`, {
+      await axios.delete(`https://jobnest-api-t8mk.onrender.com/api/users/${id}`, {
         headers,
       })
 
@@ -52,7 +52,7 @@ const headers = { Authorization: `Bearer ${token}` }
 const token = localStorage.getItem('token')
 const headers = { Authorization: `Bearer ${token}` }
     try {
-      await axios.delete(`http://localhost:5000/api/jobs/admin/${id}`, {
+      await axios.delete(`https://jobnest-api-t8mk.onrender.com/api/jobs/admin/${id}`, {
         headers,
       })
 

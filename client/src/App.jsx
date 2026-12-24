@@ -18,7 +18,7 @@ const [error, setError] = useState('')
 useEffect(() => {
   const fetchJobs = async () => {
     try {
-      const { data } = await axios.get('http://localhost:5000/api/jobs')
+      const { data } = await axios.get('https://jobnest-api-t8mk.onrender.com/api/jobs')
       setJobs(data)
     } catch {
       setError('Unable to load jobs. Please try again.')

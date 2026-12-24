@@ -24,7 +24,7 @@ function Register() {
 
     try {
       const { data } = await axios.post(
-        'http://localhost:5000/api/auth/register',
+        'https://jobnest-api-t8mk.onrender.com/api/auth/register',
         form
       )
 

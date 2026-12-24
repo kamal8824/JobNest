@@ -36,7 +36,7 @@ const [applicationsError, setApplicationsError] = useState('')
     // Fetch company jobs
     try {
       const { data } = await axios.get(
-        'http://localhost:5000/api/jobs/my-jobs',
+        'https://jobnest-api-t8mk.onrender.com/api/jobs/my-jobs',
         { headers }
       )
 
@@ -52,7 +52,7 @@ const [applicationsError, setApplicationsError] = useState('')
     // Fetch received applications separately
     try {
       const { data } = await axios.get(
-        'http://localhost:5000/api/applications/company',
+        'https://jobnest-api-t8mk.onrender.com/api/applications/company',
         { headers }
       )
 
@@ -79,7 +79,7 @@ const [applicationsError, setApplicationsError] = useState('')
     const token = localStorage.getItem('token')
 
     await axios.delete(
-      `http://localhost:5000/api/jobs/${jobId}`,
+      `https://jobnest-api-t8mk.onrender.com/api/jobs/${jobId}`,
       {
         headers: {
           Authorization: `Bearer ${token}`,
@@ -106,7 +106,7 @@ const [applicationsError, setApplicationsError] = useState('')
     const token = localStorage.getItem('token')
 
     const { data } = await axios.put(
-      `http://localhost:5000/api/jobs/${editingJob}`,
+      `https://jobnest-api-t8mk.onrender.com/api/jobs/${editingJob}`,
       {
   ...editForm,
   requirements: editForm.requirements

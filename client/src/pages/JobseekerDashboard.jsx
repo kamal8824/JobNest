@@ -16,7 +16,7 @@ function JobseekerDashboard() {
         const token = localStorage.getItem('token')
 
         const { data } = await axios.get(
-          'http://localhost:5000/api/applications/my-applications',
+          'https://jobnest-api-t8mk.onrender.com/api/applications/my-applications',
           {
             headers: {
               Authorization: `Bearer ${token}`,

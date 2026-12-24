@@ -25,7 +25,7 @@ function JobDetails() {
     const fetchJob = async () => {
       try {
         const { data } = await axios.get(
-          `http://localhost:5000/api/jobs/${id}`
+          `https://jobnest-api-t8mk.onrender.com/api/jobs/${id}`
         )
         setJob(data)
       } catch {
@@ -59,7 +59,7 @@ function JobDetails() {
       setSubmitting(true)
 
       await axios.post(
-        'http://localhost:5000/api/applications',
+        'https://jobnest-api-t8mk.onrender.com/api/applications',
         {
           jobId: job._id,
           ...application,

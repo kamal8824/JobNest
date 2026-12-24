@@ -27,7 +27,7 @@ function PostJob() {
       const token = localStorage.getItem('token')
 
       await axios.post(
-        'http://localhost:5000/api/jobs',
+        'https://jobnest-api-t8mk.onrender.com/api/jobs',
         {
           ...form,
           requirements: form.requirements
